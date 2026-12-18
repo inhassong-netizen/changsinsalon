@@ -3,75 +3,107 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Changsin Salon · Walk, meet and create in Changsin-dong</title>
-<meta name="description" content="A local community in Seoul. Small walks, conversations and craft events in Changsin-dong, in Korean and English. Come alone, you are welcome.">
-<meta property="og:title" content="Changsin Salon · Walk, meet and create in Changsin-dong">
-<meta property="og:description" content="A local community in Seoul. Small walks, conversations and craft events in Changsin-dong, in Korean and English. Come alone, you are welcome.">
+<title>Changsin Salon · Walk, meet and create in Changsin-dong, Seoul</title>
+<meta name="description" content="A local community in Seoul. Small walks, conversations and craft events in Changsin-dong. Come alone, you are welcome.">
+<meta property="og:title" content="Changsin Salon · Walk, meet and create in Changsin-dong, Seoul">
+<meta property="og:description" content="A local community in Seoul. Small walks, conversations and craft events in Changsin-dong. Come alone, you are welcome.">
+<meta property="og:image" content="https://changsinsalon.com/img/alley.jpg">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;700&family=Noto+Sans+KR:wght@400;700;900&family=Noto+Sans+SC:wght@400;700;900&family=Noto+Sans+JP:wght@400;700;900&display=swap">
 <link rel="stylesheet" href="/style.css">
 </head>
 <body>
 <header><div class="wrap bar">
-  <a class="brand" href="/">Changsin Salon</a>
-  <nav><button class="menu-btn" type="button" aria-expanded="false" onclick="var u=this.nextElementSibling;u.classList.toggle('open');this.setAttribute('aria-expanded',u.classList.contains('open'))">Menu</button><ul><li><a href="/events/">Events</a></li><li><a href="/stories/">Changsin Stories</a></li><li><a href="/community/">Community</a></li><li><a href="/about/">About</a></li><li><a href="/collaborate/">Collaborate</a></li></ul></nav>
+  <a class="brand" href="/"><i></i><span>CHANGSIN SALON</span></a>
+  <nav><button class="menu-btn" type="button" aria-expanded="false" onclick="var u=this.nextElementSibling;u.classList.toggle('open');this.setAttribute('aria-expanded',u.classList.contains('open'))">MENU</button><ul><li><a href="/events/"><span class="l l-en">Events</span><span class="l l-ko">이벤트</span><span class="l l-zh">活动</span><span class="l l-ja">イベント</span></a></li><li><a href="/stories/"><span class="l l-en">Changsin Stories</span><span class="l l-ko">창신 스토리</span><span class="l l-zh">昌信故事</span><span class="l l-ja">チャンシン・ストーリー</span></a></li><li><a href="/community/"><span class="l l-en">Community</span><span class="l l-ko">커뮤니티</span><span class="l l-zh">社区</span><span class="l l-ja">コミュニティ</span></a></li><li><a href="/about/"><span class="l l-en">About</span><span class="l l-ko">소개</span><span class="l l-zh">关于我们</span><span class="l l-ja">私たちについて</span></a></li><li><a href="/collaborate/"><span class="l l-en">Collaborate</span><span class="l l-ko">협업</span><span class="l l-zh">合作</span><span class="l l-ja">コラボ</span></a></li></ul></nav>
+  <div class="tools">
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-l="ko">한</button><button type="button" data-l="en">EN</button><button type="button" data-l="zh">中</button><button type="button" data-l="ja">日</button></div>
+    <span class="clock" id="clock">SEOUL</span>
+  </div>
 </div></header>
 <main>
-<div class="hero"><div class="wrap">
-  <div class="kicker">Changsin Salon · Seoul</div>
-  <h1>Walk, meet and create in Changsin-dong.</h1>
-  <p class="lead">A local community in Seoul for people who want to experience the neighborhood through people, stories and shared experiences.</p>
-  <div class="actions"><a class="btn primary" href="/events/alley-walk-najeon/">Join the Next Event</a><a class="btn ghost" href="/stories/">Explore Changsin</a></div>
+<div class="hero"><div class="wrap grid">
+  <div>
+    <h1 class="mega"><span class="l l-en">Walk,<br>meet,<br>create.<br><em>Changsin.</em></span><span class="l l-ko">걷고,<br>만나고,<br>만들어요.<br><em>창신동.</em></span><span class="l l-zh">漫步，<br>相遇，<br>创作。<br><em>昌信洞。</em></span><span class="l l-ja">歩いて、<br>出会って、<br>つくる。<br><em>チャンシン洞。</em></span></h1>
+    <p class="lead"><span class="l l-en">A local community in Seoul for people who want to experience the neighborhood through people, stories and shared experiences.</span><span class="l l-ko">사람과 이야기, 함께하는 경험으로 동네를 만나고 싶은 사람들을 위한 서울 창신동의 로컬 커뮤니티예요.</span><span class="l l-zh">一个首尔本地社区，为想通过人、故事和共同体验来认识街区的人而存在。</span><span class="l l-ja">人と物語、そして一緒に過ごす時間を通じてまちを体験したい人のための、ソウルのローカルコミュニティです。</span></p>
+    <div class="actions"><a class="btn primary" href="/events/alley-walk-najeon/"><span class="l l-en">Join the Next Event →</span><span class="l l-ko">다음 이벤트 신청 →</span><span class="l l-zh">报名下一场活动 →</span><span class="l l-ja">次のイベントに参加 →</span></a><a class="btn ghost" href="/stories/"><span class="l l-en">Explore Changsin</span><span class="l l-ko">창신동 둘러보기</span><span class="l l-zh">探索昌信洞</span><span class="l l-ja">チャンシン洞を知る</span></a></div>
+  </div>
+  <div class="photo"><img src="/img/alley.jpg" alt="Stairway alley in Changsin-dong at sunset"><span class="tag">CHANGSIN-DONG · SEOUL</span></div>
 </div></div>
-<section style="border-top:none;padding-top:0"><div class="wrap"><div class="event-card">
-  <div class="kicker">Next event</div>
-  <h2 style="margin:0">Changsin Alley Walk + Najeon Craft</h2>
-  <p>A small group walk through the alleys of Changsin-dong, followed by a hands-on najeon (mother-of-pearl) craft session. You take home what you make.</p>
-  <ul class="facts">
-    <li>Sat, Dec 26 · 2:00 PM</li><li>Changsin Bookshop area</li>
-    <li>Korean &amp; English</li><li>2.5 hours</li>
-    <li>KRW 20,000 · materials included</li><li>Up to 8 people</li>
-  </ul>
-  <p><span class="solo">Come alone. You are welcome here.</span></p>
-  <div class="actions" style="margin-top:4px"><a class="btn primary" href="/events/alley-walk-najeon/">Join the Event</a></div>
-</div></div></section>
-<section><div class="wrap">
-  <div class="kicker">Changsin Stories</div>
-  <h2>Stories from the people, places and everyday life of Changsin-dong.</h2>
-  <div class="list"><a class="item" href="https://www.youtube.com/@Sideby-k" target="_blank" rel="noopener"><div class="type">Series</div><div><h3>Inès in Changsin</h3><p>Inès lives in Seoul and keeps coming back to Changsin-dong. Her short animated stories follow what she finds there.</p><span class="more textlink">Watch on YouTube →</span></div></a><div class="item"><div class="type">Neighborhood</div><div><h3>Why Changsin-dong sounds like sewing machines</h3><p>How a hillside next to Dongdaemun became one of Seoul's busiest garment workshop areas.</p><span class="more" style="color:var(--muted)">Coming soon</span></div></div></div>
-  <div class="actions"><a class="btn ghost" href="/stories/">Read the Stories</a></div>
+
+<section style="padding-top:20px"><div class="wrap">
+  <div class="sechead"><div><div class="label">01 · <span class="l l-en">Next event</span><span class="l l-ko">다음 이벤트</span><span class="l l-zh">下一场活动</span><span class="l l-ja">次のイベント</span></div><h2 class="h-sec" style="margin-top:10px"><span class="l l-en">Walk with us<br><em>this month.</em></span><span class="l l-ko">이번 달,<br><em>함께 걸어요.</em></span><span class="l l-zh">这个月，<br><em>一起走走。</em></span><span class="l l-ja">今月、<br><em>一緒に歩こう。</em></span></h2></div><div class="side">Dec 2026</div></div>
+  <div class="event">
+  <div class="img"><img src="/img/alley-card.jpg" alt="Stairway alley in Changsin-dong" loading="lazy"><span class="badge"><span class="l l-en">Open</span><span class="l l-ko">모집 중</span><span class="l l-zh">报名中</span><span class="l l-ja">募集中</span></span></div>
+  <div class="body">
+    <div class="when"><small><span class="l l-en">NEXT EVENT</span><span class="l l-ko">다음 이벤트</span><span class="l l-zh">下一场活动</span><span class="l l-ja">次のイベント</span></small><span class="l l-en">Sat, Dec 26 · 2PM</span><span class="l l-ko">12.26 토 · 오후 2시</span><span class="l l-zh">12月26日 周六 · 14:00</span><span class="l l-ja">12/26（土）14:00</span></div>
+    <h3><span class="l l-en">Changsin Alley Walk + Najeon Craft</span><span class="l l-ko">창신동 골목 산책 + 자개 공예</span><span class="l l-zh">昌信洞小巷漫步 + 螺钿手作</span><span class="l l-ja">チャンシン洞路地さんぽ + 螺鈿クラフト</span></h3>
+    <p style="color:var(--muted)"><span class="l l-en">A small group walk through the sewing workshop alleys of Changsin-dong, then a hands-on najeon (mother-of-pearl) session. Take home what you make.</span><span class="l l-ko">봉제 골목을 소규모로 함께 걷고, 자개 공예로 나만의 소품을 만들어 가요.</span><span class="l l-zh">小团体一起走过昌信洞的缝纫作坊小巷，然后亲手体验螺钿（贝壳镶嵌）工艺，作品可以带回家。</span><span class="l l-ja">少人数で縫製工房の路地を歩き、螺鈿（貝細工）で自分だけの小物を作ります。作品は持ち帰れます。</span></p>
+    <div class="chips"><span class="chip"><span class="l l-en">Korean &amp; English</span><span class="l l-ko">한국어 · 영어</span><span class="l l-zh">韩语 · 英语</span><span class="l l-ja">韓国語 · 英語</span></span><span class="chip"><span class="l l-en">2.5 hours</span><span class="l l-ko">2시간 30분</span><span class="l l-zh">2.5小时</span><span class="l l-ja">2.5時間</span></span><span class="chip"><span class="l l-en">KRW 20,000</span><span class="l l-ko">20,000원</span><span class="l l-zh">20,000韩元</span><span class="l l-ja">20,000ウォン</span></span><span class="chip"><span class="l l-en">Up to 8 people</span><span class="l l-ko">최대 8명</span><span class="l l-zh">最多8人</span><span class="l l-ja">最大8名</span></span><span class="chip"><span class="l l-en">Changsin Bookshop</span><span class="l l-ko">창신책방</span><span class="l l-zh">昌信书店</span><span class="l l-ja">チャンシン書店</span></span></div>
+    <div><span class="solo"><span class="l l-en">Come alone. You are welcome here.</span><span class="l l-ko">혼자 와도 괜찮아요. 환영해요.</span><span class="l l-zh">一个人来也没关系，欢迎你。</span><span class="l l-ja">ひとりでも大丈夫。歓迎します。</span></span></div>
+    <div class="actions" style="margin-top:6px"><a class="btn primary" href="/events/alley-walk-najeon/"><span class="l l-en">Join the Event →</span><span class="l l-ko">신청하기 →</span><span class="l l-zh">立即报名 →</span><span class="l l-ja">参加する →</span></a></div>
+  </div>
+</div>
 </div></section>
+
 <section><div class="wrap">
-  <div class="kicker">Community</div>
-  <h2>Meet the people who walk, work and create in Changsin-dong.</h2>
-  <p class="sub">Hosts, neighbors, shop owners, creators and people who joined one event and kept coming back.</p>
-  <a class="btn ghost" href="/community/">Meet the Community</a>
+  <div class="sechead"><div><div class="label">02 · <span class="l l-en">Changsin stories</span><span class="l l-ko">창신 스토리</span><span class="l l-zh">昌信故事</span><span class="l l-ja">チャンシン・ストーリー</span></div><h2 class="h-sec" style="margin-top:10px"><span class="l l-en">Stories from<br><em>the alleys.</em></span><span class="l l-ko">골목에서 온<br><em>이야기.</em></span><span class="l l-zh">来自小巷的<br><em>故事。</em></span><span class="l l-ja">路地から<br><em>届く物語。</em></span></h2></div><div class="side">People · Places · Life</div></div>
+  <div class="cards"><a class="card" href="https://www.youtube.com/@Sideby-k" target="_blank" rel="noopener"><span class="type"><span class="l l-en">Series</span><span class="l l-ko">시리즈</span><span class="l l-zh">系列</span><span class="l l-ja">シリーズ</span></span><h3><span class="l l-en">Inès in Changsin</span><span class="l l-ko">이네스의 창신동</span><span class="l l-zh">伊内丝的昌信洞</span><span class="l l-ja">イネスのチャンシン洞</span></h3><p><span class="l l-en">Inès lives in Seoul and keeps coming back to Changsin-dong. Short animated stories about what she finds.</span><span class="l l-ko">서울에 사는 이네스가 창신동에서 발견한 것들을 담은 짧은 애니메이션.</span><span class="l l-zh">住在首尔的伊内丝常常回到昌信洞，短篇动画记录她的发现。</span><span class="l l-ja">ソウルに住むイネスがチャンシン洞で見つけたものを描く短編アニメ。</span></p><span class="more"><span class="l l-en">Watch on YouTube →</span><span class="l l-ko">유튜브에서 보기 →</span><span class="l l-zh">在YouTube观看 →</span><span class="l l-ja">YouTubeで見る →</span></span></a><div class="card soon"><span class="type"><span class="l l-en">Neighborhood</span><span class="l l-ko">동네</span><span class="l l-zh">街区</span><span class="l l-ja">まち</span></span><h3><span class="l l-en">Why Changsin-dong sounds like sewing machines</span><span class="l l-ko">창신동에서 재봉틀 소리가 들리는 이유</span><span class="l l-zh">为什么昌信洞到处是缝纫机的声音</span><span class="l l-ja">チャンシン洞にミシンの音が響く理由</span></h3><p><span class="l l-en">How a hillside next to Dongdaemun became one of Seoul's busiest garment workshop areas.</span><span class="l l-ko">동대문 옆 언덕이 서울의 봉제 골목이 되기까지.</span><span class="l l-zh">东大门旁的山坡如何成为首尔最繁忙的制衣作坊区。</span><span class="l l-ja">東大門の隣の坂道が、ソウル屈指の縫製工房街になるまで。</span></p><span class="more" style="color:var(--muted)"><span class="l l-en">Coming soon</span><span class="l l-ko">준비 중</span><span class="l l-zh">即将推出</span><span class="l l-ja">近日公開</span></span></div><div class="card soon"><span class="type"><span class="l l-en">People</span><span class="l l-ko">사람들</span><span class="l l-zh">人物</span><span class="l l-ja">ひと</span></span><h3><span class="l l-en">The people behind the sewing workshops</span><span class="l l-ko">봉제 공장 사람들</span><span class="l l-zh">缝纫作坊里的人们</span><span class="l l-ja">縫製工房の人びと</span></h3><p><span class="l l-en">Conversations with people who make things by hand in Changsin-dong.</span><span class="l l-ko">창신동에서 손으로 일하는 사람들과의 대화.</span><span class="l l-zh">与在昌信洞用双手工作的人们对话。</span><span class="l l-ja">チャンシン洞で手仕事をする人たちとの対話。</span></p><span class="more" style="color:var(--muted)"><span class="l l-en">Coming soon</span><span class="l l-ko">준비 중</span><span class="l l-zh">即将推出</span><span class="l l-ja">近日公開</span></span></div></div>
+  <div class="actions"><a class="btn dark" href="/stories/"><span class="l l-en">Read the Stories →</span><span class="l l-ko">스토리 읽기 →</span><span class="l l-zh">阅读故事 →</span><span class="l l-ja">ストーリーを読む →</span></a></div>
 </div></section>
-<section><div class="wrap">
-  <div class="kicker">Past events</div>
-  <h2>See what we have explored together.</h2>
-  <div class="list"><div class="item"><div class="type">2026</div><div><h3>Changsin-dong walking tours</h3><p>Two small walking tours for international residents, with our own hand-drawn Changsin-dong map.</p></div></div></div>
-  <div class="actions"><a class="btn ghost" href="/events/#past">View Event Archive</a></div>
+
+<section class="block"><div class="wrap">
+  <div class="sechead"><div><div class="label">03 · <span class="l l-en">Community</span><span class="l l-ko">커뮤니티</span><span class="l l-zh">社区</span><span class="l l-ja">コミュニティ</span></div><h2 class="h-sec" style="margin-top:10px"><span class="l l-en">Come alone.<br><em>Leave with friends.</em></span><span class="l l-ko">혼자 와서,<br><em>친구와 돌아가요.</em></span><span class="l l-zh">一个人来，<br><em>带着朋友离开。</em></span><span class="l l-ja">ひとりで来て、<br><em>友達と帰ろう。</em></span></h2></div><div class="side">Small groups · Max 8</div></div>
+  <p class="lead" style="color:#fff"><span class="l l-en">Meet the people who walk, work and create in Changsin-dong.</span><span class="l l-ko">창신동에서 걷고, 일하고, 만드는 사람들을 만나 보세요.</span><span class="l l-zh">认识在昌信洞漫步、工作和创作的人们。</span><span class="l l-ja">チャンシン洞で歩き、働き、つくる人たちに会いに来てください。</span></p>
+  <div class="people"><div class="person"><b><span class="l l-en">Hosts</span><span class="l l-ko">호스트</span><span class="l l-zh">主理人</span><span class="l l-ja">ホスト</span></b><span><span class="l l-en">Open your own walk, class or gathering.</span><span class="l l-ko">나만의 산책, 클래스, 모임을 열어요.</span><span class="l l-zh">发起你自己的漫步、课程或聚会。</span><span class="l l-ja">自分の散歩・クラス・集まりを開く人。</span></span></div><div class="person"><b><span class="l l-en">Neighbors</span><span class="l l-ko">동네 주민</span><span class="l l-zh">街坊邻居</span><span class="l l-ja">ご近所さん</span></b><span><span class="l l-en">They know every stairway and shortcut.</span><span class="l l-ko">계단길과 지름길을 다 아는 사람들.</span><span class="l l-zh">熟悉每条台阶和近路的人。</span><span class="l l-ja">階段道も近道も知り尽くした人。</span></span></div><div class="person"><b><span class="l l-en">Shop owners</span><span class="l l-ko">가게 사장님</span><span class="l l-zh">店主</span><span class="l l-ja">お店の人</span></b><span><span class="l l-en">Bookshops, cafés and workshops that open their doors.</span><span class="l l-ko">문을 열어 주는 책방, 카페, 공방.</span><span class="l l-zh">敞开大门的书店、咖啡馆和工作室。</span><span class="l l-ja">扉を開いてくれる書店・カフェ・工房。</span></span></div><div class="person"><b><span class="l l-en">Creators</span><span class="l l-ko">크리에이터</span><span class="l l-zh">创作者</span><span class="l l-ja">クリエイター</span></b><span><span class="l l-en">Makers, illustrators and writers in the neighborhood.</span><span class="l l-ko">동네의 메이커, 일러스트레이터, 작가.</span><span class="l l-zh">街区里的手作人、插画师和作家。</span><span class="l l-ja">まちのメーカー、イラストレーター、作家。</span></span></div><div class="person"><b><span class="l l-en">Participants</span><span class="l l-ko">참가자</span><span class="l l-zh">参与者</span><span class="l l-ja">参加者</span></b><span><span class="l l-en">They come alone and come back with friends.</span><span class="l l-ko">혼자 왔다가 친구와 다시 와요.</span><span class="l l-zh">一个人来，和朋友一起再来。</span><span class="l l-ja">ひとりで来て、友達と戻ってくる人。</span></span></div><div class="person"><b><span class="l l-en">Partners</span><span class="l l-ko">파트너</span><span class="l l-zh">合作伙伴</span><span class="l l-ja">パートナー</span></b><span><span class="l l-en">Local cooperatives and organizations.</span><span class="l l-ko">지역 협동조합과 단체.</span><span class="l l-zh">本地合作社和机构。</span><span class="l l-ja">地域の協同組合や団体。</span></span></div></div>
+  <div class="actions"><a class="btn light" href="/community/"><span class="l l-en">Meet the Community →</span><span class="l l-ko">커뮤니티 보기 →</span><span class="l l-zh">认识社区 →</span><span class="l l-ja">コミュニティを見る →</span></a></div>
 </div></section>
+
 <section><div class="wrap">
-  <div class="kicker">About Changsin Salon</div>
-  <h2>A different way to experience Seoul, through Changsin-dong.</h2>
-  <p class="sub">Changsin Salon is a bilingual local community connecting people, places and stories in Changsin-dong, Seoul. We create small events and local experiences for people who want to see another side of the city.</p>
-  <a class="btn ghost" href="/about/">Learn More</a>
+  <div class="sechead"><div><div class="label">04 · <span class="l l-en">Past events</span><span class="l l-ko">지난 이벤트</span><span class="l l-zh">往期活动</span><span class="l l-ja">過去のイベント</span></div><h2 class="h-sec" style="margin-top:10px"><span class="l l-en">What we<br><em>explored.</em></span><span class="l l-ko">함께<br><em>걸었던 길.</em></span><span class="l l-zh">我们一起<br><em>走过的路。</em></span><span class="l l-ja">一緒に<br><em>歩いた道。</em></span></h2></div><div class="side">Archive</div></div>
+  <div class="rows"><div class="row"><span class="d">2026</span><div><h3><span class="l l-en">Changsin-dong walking tours</span><span class="l l-ko">창신동 워킹 투어</span><span class="l l-zh">昌信洞徒步导览</span><span class="l l-ja">チャンシン洞ウォーキングツアー</span></h3><p><span class="l l-en">Two small walking tours for international residents, with our own hand-drawn map.</span><span class="l l-ko">국내 거주 외국인과 함께한 두 번의 소규모 투어, 직접 만든 지도와 함께.</span><span class="l l-zh">为在韩外国居民举办的两次小型徒步导览，附手绘地图。</span><span class="l l-ja">在韓外国人と歩いた2回の少人数ツアー。手描きの地図付き。</span></p></div></div></div>
+  <div class="actions"><a class="btn ghost" href="/events/#past"><span class="l l-en">View Event Archive</span><span class="l l-ko">지난 이벤트 보기</span><span class="l l-zh">查看往期活动</span><span class="l l-ja">過去のイベントを見る</span></a></div>
 </div></section>
-<section><div class="wrap">
-  <div class="kicker">Collaborate with us</div>
-  <h2>Want to create a local event, story or experience in Changsin-dong?</h2>
-  <div class="actions"><a class="btn primary" href="/collaborate/">Contact Us</a></div>
+
+<section style="padding-top:0"><div class="wrap split">
+  <div><div class="label">05 · <span class="l l-en">About</span><span class="l l-ko">소개</span><span class="l l-zh">关于</span><span class="l l-ja">私たちについて</span></div>
+    <h2 class="h-sec" style="margin-top:10px;font-size:clamp(32px,4.6vw,60px)"><span class="l l-en">A different way to experience <em>Seoul.</em></span><span class="l l-ko">서울을 만나는 <em>다른 방법.</em></span><span class="l l-zh">体验<em>首尔</em>的另一种方式。</span><span class="l l-ja"><em>ソウル</em>を体験する、もうひとつの方法。</span></h2></div>
+  <div><p class="lead"><span class="l l-en">Changsin Salon is a bilingual local community connecting people, places and stories in Changsin-dong. We create small events for people who want to see another side of the city.</span><span class="l l-ko">창신살롱은 창신동의 사람, 장소, 이야기를 잇는 이중언어 로컬 커뮤니티예요. 도시의 다른 얼굴을 보고 싶은 사람들을 위해 작은 이벤트를 만들어요.</span><span class="l l-zh">昌信沙龙是一个双语本地社区，连接昌信洞的人、地方和故事，为想看到城市另一面的人举办小型活动。</span><span class="l l-ja">チャンシン・サロンは、チャンシン洞の人・場所・物語をつなぐバイリンガルのローカルコミュニティ。街のもうひとつの顔を見たい人のために、小さなイベントをつくっています。</span></p>
+    <div class="actions"><a class="btn ghost" href="/about/"><span class="l l-en">Learn More</span><span class="l l-ko">더 알아보기</span><span class="l l-zh">了解更多</span><span class="l l-ja">もっと知る</span></a></div></div>
+</div></section>
+
+<section class="block" style="background:var(--ink)"><div class="wrap">
+  <div class="label" style="color:var(--accent);opacity:1">06 · <span class="l l-en">Collaborate</span><span class="l l-ko">협업</span><span class="l l-zh">合作</span><span class="l l-ja">コラボ</span></div>
+  <h2 class="h-sec" style="margin:10px 0 18px"><span class="l l-en">Make something<br><em style='color:var(--accent)'>in Changsin.</em></span><span class="l l-ko">창신동에서<br><em style='color:var(--accent)'>함께 만들어요.</em></span><span class="l l-zh">在昌信洞<br><em style='color:var(--accent)'>一起创作。</em></span><span class="l l-ja">チャンシン洞で<br><em style='color:var(--accent)'>一緒につくろう。</em></span></h2>
+  <p class="lead" style="color:#ccc"><span class="l l-en">Want to create a local event, story or experience in Changsin-dong?</span><span class="l l-ko">창신동에서 로컬 이벤트, 이야기, 경험을 만들고 싶나요?</span><span class="l l-zh">想在昌信洞打造本地活动、故事或体验吗？</span><span class="l l-ja">チャンシン洞でイベントや物語、体験をつくりたい方へ。</span></p>
+  <div class="actions"><a class="btn primary" href="/collaborate/"><span class="l l-en">Contact Us →</span><span class="l l-ko">문의하기 →</span><span class="l l-zh">联系我们 →</span><span class="l l-ja">お問い合わせ →</span></a></div>
 </div></section>
 
 </main>
-<footer><div class="wrap row">
-  <div><b style="color:var(--ink)">Changsin Salon</b><br>A local community in Changsin-dong, Seoul.<br>
-  <a href="https://www.instagram.com/changsinsalon/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.meetup.com/changsin-salon/" target="_blank" rel="noopener">Meetup</a> · <a href="https://www.youtube.com/@Sideby-k" target="_blank" rel="noopener">YouTube</a></div>
-  <div class="by"><img src="/img/sideby-logo.png" alt="SideBy" width="72"><div>Created by <a href="https://www.instagram.com/sideby.kr/" target="_blank" rel="noopener">SideBy</a>, a local creator in Changsin-dong<br>상호 사이드바이</div></div>
+<footer><div class="wrap">
+  <div class="big">Walk, meet,<br><em>create.</em></div>
+  <div class="row2">
+    <div><div class="mono">Changsin Salon · Seoul</div>
+      <a href="https://www.instagram.com/changsinsalon/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.meetup.com/changsin-salon/" target="_blank" rel="noopener">Meetup</a> · <a href="https://www.youtube.com/@Sideby-k" target="_blank" rel="noopener">YouTube</a></div>
+    <div class="by"><img src="/img/sideby-logo.png" alt="SideBy" width="70"><div><div class="mono">Created by</div><a href="https://www.instagram.com/sideby.kr/" target="_blank" rel="noopener">SideBy</a> · <span class="l l-en">a local creator in Changsin-dong</span><span class="l l-ko">창신동 로컬 크리에이터</span><span class="l l-zh">昌信洞本地创作者</span><span class="l l-ja">チャンシン洞のローカルクリエイター</span><br><span style="color:#888">상호 사이드바이</span></div></div>
+  </div>
 </div></footer>
+<script>
+(function(){
+ var root=document.documentElement,LS=['en','ko','zh','ja'];
+ function set(l){if(LS.indexOf(l)<0)l='en';root.lang=l;try{localStorage.setItem('cs_lang',l)}catch(e){}
+  document.querySelectorAll('.langs button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l)})}
+ var s=null;try{s=localStorage.getItem('cs_lang')}catch(e){}
+ var q=new URLSearchParams(location.search).get('lang');
+ var n=(navigator.language||'en').slice(0,2);
+ set(q||s||(LS.indexOf(n)>=0?n:'en'));
+ document.querySelectorAll('.langs button').forEach(function(b){b.addEventListener('click',function(){set(b.dataset.l)})});
+ var c=document.getElementById('clock');
+ function tick(){if(!c)return;var t=new Date().toLocaleTimeString('en-GB',{timeZone:'Asia/Seoul',hour:'2-digit',minute:'2-digit'});c.textContent='SEOUL · '+t}
+ tick();setInterval(tick,20000);
+})();
+</script>
 </body>
 </html>
