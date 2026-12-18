@@ -16,10 +16,10 @@
 </head>
 <body>
 <header><div class="wrap bar">
-  <a class="brand" href="/"><i></i><span>CHANGSIN SALON</span></a>
+  <a class="brand" href="/"><img src="/img/mark-navy.jpg" alt="" width="30" height="30"><span>CHANGSIN SALON</span></a>
   <nav><button class="menu-btn" type="button" aria-expanded="false" onclick="var u=this.nextElementSibling;u.classList.toggle('open');this.setAttribute('aria-expanded',u.classList.contains('open'))">MENU</button><ul><li><a href="/events/"><span class="l l-en">Events</span><span class="l l-ko">이벤트</span><span class="l l-zh">活动</span><span class="l l-ja">イベント</span></a></li><li><a href="/stories/"><span class="l l-en">Changsin Stories</span><span class="l l-ko">창신 스토리</span><span class="l l-zh">昌信故事</span><span class="l l-ja">チャンシン・ストーリー</span></a></li><li><a href="/community/"><span class="l l-en">Community</span><span class="l l-ko">커뮤니티</span><span class="l l-zh">社区</span><span class="l l-ja">コミュニティ</span></a></li><li><a href="/about/"><span class="l l-en">About</span><span class="l l-ko">소개</span><span class="l l-zh">关于我们</span><span class="l l-ja">私たちについて</span></a></li><li><a href="/collaborate/" aria-current="page"><span class="l l-en">Collaborate</span><span class="l l-ko">협업</span><span class="l l-zh">合作</span><span class="l l-ja">コラボ</span></a></li></ul></nav>
   <div class="tools">
-    <div class="langs" role="group" aria-label="Language"><button type="button" data-l="ko">한</button><button type="button" data-l="en">EN</button><button type="button" data-l="zh">中</button><button type="button" data-l="ja">日</button></div>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-l="en">EN</button><button type="button" data-l="ko">한</button><button type="button" data-l="zh">中</button><button type="button" data-l="ja">日</button></div>
     <span class="clock" id="clock">SEOUL</span>
   </div>
 </div></header>
@@ -36,12 +36,12 @@
     <div class="card"><span class="type">03</span><h3><span class="l l-en">Work with us</span><span class="l l-ko">함께 일하기</span><span class="l l-zh">与我们合作</span><span class="l l-ja">一緒に仕事をする</span></h3><p><span class="l l-en">Local content, programs and branding for organizations and brands.</span><span class="l l-ko">기관과 브랜드를 위한 로컬 콘텐츠, 프로그램, 브랜딩.</span><span class="l l-zh">为机构和品牌提供本地内容、项目策划与品牌塑造。</span><span class="l l-ja">団体やブランドのためのローカルコンテンツ、プログラム、ブランディング。</span></p></div>
   </div>
   <div class="note"><span class="l l-en">Send us a message on Instagram with who you are and what you have in mind. We reply within a few days.</span><span class="l l-ko">인스타그램 메시지로 소개와 생각하신 내용을 보내 주세요. 며칠 안에 답장드려요.</span><span class="l l-zh">请通过Instagram私信告诉我们你是谁、有什么想法，我们会在几天内回复。</span><span class="l l-ja">Instagramのメッセージで、自己紹介とアイデアを送ってください。数日以内にお返事します。</span></div>
-  <div class="actions"><a class="btn primary" href="https://www.instagram.com/sideby.kr/" target="_blank" rel="noopener"><span class="l l-en">Contact Us on Instagram →</span><span class="l l-ko">인스타그램으로 문의 →</span><span class="l l-zh">通过Instagram联系 →</span><span class="l l-ja">Instagramで問い合わせ →</span></a><a class="btn ghost" href="https://blog.naver.com/mongdal-" target="_blank" rel="noopener">SideBy Blog</a></div>
+  <div class="actions"><a class="btn primary" href="https://www.instagram.com/sideby.kr/" target="_blank" rel="noopener"><span class="l l-en">Contact Us on Instagram</span><span class="l l-ko">인스타그램으로 문의</span><span class="l l-zh">通过Instagram联系</span><span class="l l-ja">Instagramで問い合わせ</span></a><a class="btn ghost" href="https://blog.naver.com/mongdal-" target="_blank" rel="noopener">SideBy Blog</a></div>
 </div></section>
 
 </main>
 <footer><div class="wrap">
-  <div class="big">Walk, meet,<br><em>create.</em></div>
+  <div style="display:flex;align-items:center;gap:18px"><img src="/img/mark-navy.jpg" alt="" width="84" height="84" style="border-radius:14px"><div class="big" style="font-size:clamp(34px,6vw,72px)">Changsin<br><em>Salon.</em></div></div>
   <div class="row2">
     <div><div class="mono">Changsin Salon · Seoul</div>
       <a href="https://www.instagram.com/changsinsalon/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.meetup.com/changsin-salon/" target="_blank" rel="noopener">Meetup</a> · <a href="https://www.youtube.com/@Sideby-k" target="_blank" rel="noopener">YouTube</a></div>
@@ -56,7 +56,7 @@
  var s=null;try{s=localStorage.getItem('cs_lang')}catch(e){}
  var q=new URLSearchParams(location.search).get('lang');
  var n=(navigator.language||'en').slice(0,2);
- set(q||s||(LS.indexOf(n)>=0?n:'en'));
+ set(q||s||'en');
  document.querySelectorAll('.langs button').forEach(function(b){b.addEventListener('click',function(){set(b.dataset.l)})});
  var c=document.getElementById('clock');
  function tick(){if(!c)return;var t=new Date().toLocaleTimeString('en-GB',{timeZone:'Asia/Seoul',hour:'2-digit',minute:'2-digit'});c.textContent='SEOUL · '+t}

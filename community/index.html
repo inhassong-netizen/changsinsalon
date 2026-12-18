@@ -16,10 +16,10 @@
 </head>
 <body>
 <header><div class="wrap bar">
-  <a class="brand" href="/"><i></i><span>CHANGSIN SALON</span></a>
+  <a class="brand" href="/"><img src="/img/mark-navy.jpg" alt="" width="30" height="30"><span>CHANGSIN SALON</span></a>
   <nav><button class="menu-btn" type="button" aria-expanded="false" onclick="var u=this.nextElementSibling;u.classList.toggle('open');this.setAttribute('aria-expanded',u.classList.contains('open'))">MENU</button><ul><li><a href="/events/"><span class="l l-en">Events</span><span class="l l-ko">이벤트</span><span class="l l-zh">活动</span><span class="l l-ja">イベント</span></a></li><li><a href="/stories/"><span class="l l-en">Changsin Stories</span><span class="l l-ko">창신 스토리</span><span class="l l-zh">昌信故事</span><span class="l l-ja">チャンシン・ストーリー</span></a></li><li><a href="/community/" aria-current="page"><span class="l l-en">Community</span><span class="l l-ko">커뮤니티</span><span class="l l-zh">社区</span><span class="l l-ja">コミュニティ</span></a></li><li><a href="/about/"><span class="l l-en">About</span><span class="l l-ko">소개</span><span class="l l-zh">关于我们</span><span class="l l-ja">私たちについて</span></a></li><li><a href="/collaborate/"><span class="l l-en">Collaborate</span><span class="l l-ko">협업</span><span class="l l-zh">合作</span><span class="l l-ja">コラボ</span></a></li></ul></nav>
   <div class="tools">
-    <div class="langs" role="group" aria-label="Language"><button type="button" data-l="ko">한</button><button type="button" data-l="en">EN</button><button type="button" data-l="zh">中</button><button type="button" data-l="ja">日</button></div>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-l="en">EN</button><button type="button" data-l="ko">한</button><button type="button" data-l="zh">中</button><button type="button" data-l="ja">日</button></div>
     <span class="clock" id="clock">SEOUL</span>
   </div>
 </div></header>
@@ -33,12 +33,12 @@
 <section><div class="wrap split">
   <div><div class="label"><span class="l l-en">Become a host</span><span class="l l-ko">호스트 되기</span><span class="l l-zh">成为主理人</span><span class="l l-ja">ホストになる</span></div><h2 class="h-sec" style="margin-top:10px;font-size:clamp(32px,4.6vw,60px)"><span class="l l-en">Host your own <em>gathering.</em></span><span class="l l-ko">나만의 <em>모임</em>을 열어 보세요.</span><span class="l l-zh">发起你自己的<em>聚会。</em></span><span class="l l-ja">自分の<em>集まり</em>を開こう。</span></h2></div>
   <div><p class="lead"><span class="l l-en">A walk, a language exchange, a drawing session, a board game night. If you have an idea, we help with the space, the date and finding people.</span><span class="l l-ko">산책, 언어교환, 드로잉, 보드게임 밤. 아이디어만 있으면 공간, 날짜, 사람 모으기는 저희가 도와요.</span><span class="l l-zh">漫步、语言交换、绘画、桌游之夜……只要有想法，场地、时间和招募都由我们来帮忙。</span><span class="l l-ja">散歩、言語交換、ドローイング、ボードゲームの夜。アイデアがあれば、場所・日程・人集めは私たちがサポートします。</span></p>
-  <div class="actions"><a class="btn primary" href="/collaborate/"><span class="l l-en">Tell Us Your Idea →</span><span class="l l-ko">아이디어 보내기 →</span><span class="l l-zh">告诉我们你的想法 →</span><span class="l l-ja">アイデアを送る →</span></a></div></div>
+  <div class="actions"><a class="btn primary" href="/collaborate/"><span class="l l-en">Tell Us Your Idea</span><span class="l l-ko">아이디어 보내기</span><span class="l l-zh">告诉我们你的想法</span><span class="l l-ja">アイデアを送る</span></a></div></div>
 </div></section>
 
 </main>
 <footer><div class="wrap">
-  <div class="big">Walk, meet,<br><em>create.</em></div>
+  <div style="display:flex;align-items:center;gap:18px"><img src="/img/mark-navy.jpg" alt="" width="84" height="84" style="border-radius:14px"><div class="big" style="font-size:clamp(34px,6vw,72px)">Changsin<br><em>Salon.</em></div></div>
   <div class="row2">
     <div><div class="mono">Changsin Salon · Seoul</div>
       <a href="https://www.instagram.com/changsinsalon/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.meetup.com/changsin-salon/" target="_blank" rel="noopener">Meetup</a> · <a href="https://www.youtube.com/@Sideby-k" target="_blank" rel="noopener">YouTube</a></div>
@@ -53,7 +53,7 @@
  var s=null;try{s=localStorage.getItem('cs_lang')}catch(e){}
  var q=new URLSearchParams(location.search).get('lang');
  var n=(navigator.language||'en').slice(0,2);
- set(q||s||(LS.indexOf(n)>=0?n:'en'));
+ set(q||s||'en');
  document.querySelectorAll('.langs button').forEach(function(b){b.addEventListener('click',function(){set(b.dataset.l)})});
  var c=document.getElementById('clock');
  function tick(){if(!c)return;var t=new Date().toLocaleTimeString('en-GB',{timeZone:'Asia/Seoul',hour:'2-digit',minute:'2-digit'});c.textContent='SEOUL · '+t}
