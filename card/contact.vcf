@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N;CHARSET=UTF-8:이름;;;;
+FN;CHARSET=UTF-8:이름
+ORG;CHARSET=UTF-8:사이드바이 SideBy
+TITLE;CHARSET=UTF-8:대표
+URL:https://changsinsalon.com/card/
+X-SOCIALPROFILE;TYPE=instagram:https://www.instagram.com/sideby.kr/
+NOTE;CHARSET=UTF-8:창신동 로컬 크리에이터 · 창신살롱 운영
+END:VCARD
