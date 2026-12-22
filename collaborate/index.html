@@ -9,21 +9,27 @@
 <meta property="og:description" content="Create a local event, story or experience in Changsin-dong with Changsin Salon.">
 <meta property="og:image" content="https://changsinsalon.com/img/logo-wide.jpg?v=3">
 <meta property="og:type" content="website">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Do+Hyeon&family=Gowun+Dodum&family=Inter:wght@400;600;800&family=Noto+Serif+SC:wght@700&family=Noto+Serif+JP:wght@700&family=JetBrains+Mono:wght@400;700&family=Noto+Sans+KR:wght@400;700;900&family=Noto+Sans+SC:wght@400;700;900&family=Noto+Sans+JP:wght@400;700;900&display=swap">
 <link rel="stylesheet" href="/style.css?v=6">
 </head>
 <body>
-<div class="top"><div class="w"><a class="brand" href="/">Changsin Salon</a>
-<div class="langs" role="group" aria-label="Language"><button type="button" data-l="en">EN</button><button type="button" data-l="ko">한</button><button type="button" data-l="zh">中</button><button type="button" data-l="ja">日</button></div></div></div>
-<div class="w">
-<nav><a href="/events/"><span class="l l-en">Events</span><span class="l l-ko">이벤트</span><span class="l l-zh">活动</span><span class="l l-ja">イベント</span></a><a href="/stories/"><span class="l l-en">Stories</span><span class="l l-ko">이야기</span><span class="l l-zh">故事</span><span class="l l-ja">ストーリー</span></a><a href="/community/"><span class="l l-en">Community</span><span class="l l-ko">커뮤니티</span><span class="l l-zh">社区</span><span class="l l-ja">交流</span></a><a href="/about/"><span class="l l-en">About</span><span class="l l-ko">소개</span><span class="l l-zh">关于</span><span class="l l-ja">紹介</span></a><a href="/collaborate/" aria-current=page><span class="l l-en">Collab</span><span class="l l-ko">협업</span><span class="l l-zh">合作</span><span class="l l-ja">コラボ</span></a></nav>
+<header><div class="wrap bar">
+  <a class="brand" href="/"><img src="/img/mark-cream.png" alt="" height="34"><span>Changsin Salon</span></a>
+  <nav><button class="menu-btn" type="button" aria-expanded="false" onclick="var u=this.nextElementSibling;u.classList.toggle('open');this.setAttribute('aria-expanded',u.classList.contains('open'))">MENU</button><ul><li><a href="/events/"><span class="l l-en">Events</span><span class="l l-ko">이벤트</span><span class="l l-zh">活动</span><span class="l l-ja">イベント</span></a></li><li><a href="/stories/"><span class="l l-en">Changsin Stories</span><span class="l l-ko">창신 스토리</span><span class="l l-zh">昌信故事</span><span class="l l-ja">チャンシン・ストーリー</span></a></li><li><a href="/community/"><span class="l l-en">Community</span><span class="l l-ko">커뮤니티</span><span class="l l-zh">社区</span><span class="l l-ja">コミュニティ</span></a></li><li><a href="/about/"><span class="l l-en">About</span><span class="l l-ko">소개</span><span class="l l-zh">关于我们</span><span class="l l-ja">私たちについて</span></a></li><li><a href="/collaborate/" aria-current="page"><span class="l l-en">Collaborate</span><span class="l l-ko">협업</span><span class="l l-zh">合作</span><span class="l l-ja">コラボ</span></a></li></ul></nav>
+  <div class="tools">
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-l="en">EN</button><button type="button" data-l="ko">한</button><button type="button" data-l="zh">中</button><button type="button" data-l="ja">日</button></div>
+    <span class="clock" id="clock">SEOUL</span>
+  </div>
+</div></header>
 <main>
-<section class="block"><div class="in">
-  <div class="label"><span class="l l-en">Collaborate</span><span class="l l-ko">협업</span><span class="l l-zh">合作</span><span class="l l-ja">コラボ</span></div>
-  <h1 class="mega"><span class="l l-en">Make something <em>in Changsin</em></span><span class="l l-ko">창신동에서 <em>함께 만들어요</em></span><span class="l l-zh">在昌信洞<em>一起创作</em></span><span class="l l-ja">チャンシン洞で<em>一緒につくろう</em></span></h1>
-  <p class="lead"><span class="l l-en">We work with hosts, local shops, creators, brands and organizations on events, stories and experiences.</span><span class="l l-ko">호스트, 동네 가게, 크리에이터, 브랜드, 기관과 함께 이벤트, 이야기, 경험을 만들어요.</span><span class="l l-zh">我们与主理人、本地店铺、创作者、品牌和机构合作，打造活动、故事与体验。</span><span class="l l-ja">ホスト、地元のお店、クリエイター、ブランド、団体と一緒に、イベントや物語、体験をつくっています。</span></p>
+<section class="block" style="background:#2B1D18;padding-top:64px"><div class="wrap">
+  <div class="label" style="color:#E7B9A0;opacity:1"><span class="l l-en">Collaborate</span><span class="l l-ko">협업</span><span class="l l-zh">合作</span><span class="l l-ja">コラボ</span></div>
+  <h1 class="mega" style="font-size:clamp(46px,8.5vw,120px);margin:10px 0 22px"><span class="l l-en">Make something<br><em style='color:#E7B9A0'>in Changsin</em></span><span class="l l-ko">창신동에서<br><em style='color:#E7B9A0'>함께 만들어요</em></span><span class="l l-zh">在昌信洞<br><em style='color:#E7B9A0'>一起创作</em></span><span class="l l-ja">チャンシン洞で<br><em style='color:#E7B9A0'>一緒につくろう</em></span></h1>
+  <p class="lead" style="color:#ccc"><span class="l l-en">We work with hosts, local shops, creators, brands and organizations on events, stories and experiences.</span><span class="l l-ko">호스트, 동네 가게, 크리에이터, 브랜드, 기관과 함께 이벤트, 이야기, 경험을 만들어요.</span><span class="l l-zh">我们与主理人、本地店铺、创作者、品牌和机构合作，打造活动、故事与体验。</span><span class="l l-ja">ホスト、地元のお店、クリエイター、ブランド、団体と一緒に、イベントや物語、体験をつくっています。</span></p>
 </div></section>
-<section><div class="in">
+<section><div class="wrap">
   <div class="cards">
     <div class="card"><span class="type">01</span><h3><span class="l l-en">Host an event</span><span class="l l-ko">이벤트 열기</span><span class="l l-zh">举办活动</span><span class="l l-ja">イベントを開く</span></h3><p><span class="l l-en">Open your own walk, class or gathering under Changsin Salon.</span><span class="l l-ko">창신살롱 이름으로 산책, 클래스, 모임을 열어요.</span><span class="l l-zh">以昌信沙龙的名义发起漫步、课程或聚会。</span><span class="l l-ja">チャンシン・サロンとして散歩やクラス、集まりを開けます。</span></p></div>
     <div class="card"><span class="type">02</span><h3><span class="l l-en">Open your space</span><span class="l l-ko">공간 열기</span><span class="l l-zh">开放你的空间</span><span class="l l-ja">スペースを開く</span></h3><p><span class="l l-en">Run a café, shop or workshop in the area? Host a small group with us.</span><span class="l l-ko">동네에서 카페, 가게, 공방을 하시나요? 작은 모임을 함께 열어요.</span><span class="l l-zh">在附近经营咖啡馆、店铺或工作室？和我们一起接待小团体吧。</span><span class="l l-ja">近くでカフェやお店、工房を営んでいる方、少人数の集まりを一緒に。</span></p></div>
@@ -34,8 +40,14 @@
 </div></section>
 
 </main>
-<footer><a href="https://www.instagram.com/changsinsalon/">Instagram</a> · <a href="https://www.meetup.com/changsin-salon/">Meetup</a> · <a href="https://www.youtube.com/@Sideby-k">YouTube</a> · <a href="https://sideby.substack.com">Substack</a> · <a href="/links/"><span class="l l-en">All links</span><span class="l l-ko">모든 채널</span><span class="l l-zh">全部链接</span><span class="l l-ja">すべてのリンク</span></a><br>Created by <a href="https://www.instagram.com/sideby.kr/">SideBy</a> · 상호 사이드바이</footer>
-</div>
+<div class="check"></div><footer><div class="wrap">
+  <div style="display:flex;align-items:center;gap:18px"><img src="/img/mark-navy.jpg" alt="" width="84" height="84" style="border-radius:14px"><div class="big" style="font-size:clamp(34px,6vw,72px)">Changsin<br><em>Salon</em></div></div>
+  <div class="row2">
+    <div><div class="mono">Changsin Salon · Seoul</div>
+      <a href="https://www.instagram.com/changsinsalon/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.meetup.com/changsin-salon/" target="_blank" rel="noopener">Meetup</a> · <a href="https://www.youtube.com/@Sideby-k" target="_blank" rel="noopener">YouTube</a> · <a href="https://sideby.substack.com" target="_blank" rel="noopener">Substack</a> · <a href="/links/"><span class="l l-en">All links</span><span class="l l-ko">모든 채널</span><span class="l l-zh">全部链接</span><span class="l l-ja">すべてのリンク</span></a></div>
+    <div class="by"><img src="/img/sideby-logo.png" alt="SideBy" width="70"><div><div class="mono">Created by</div><a href="https://www.instagram.com/sideby.kr/" target="_blank" rel="noopener">SideBy</a> · <span class="l l-en">a local creator in Changsin-dong</span><span class="l l-ko">창신동 로컬 크리에이터</span><span class="l l-zh">昌信洞本地创作者</span><span class="l l-ja">チャンシン洞のローカルクリエイター</span><br><span style="color:#888">상호 사이드바이</span></div></div>
+  </div>
+</div></footer>
 <script>
 (function(){
  var root=document.documentElement,LS=['en','ko','zh','ja'];
