@@ -39,13 +39,14 @@
 <script>
 (function(){
  var box=document.getElementById('sub-posts');if(!box||!window.fetch)return;
- fetch('https://raw.githubusercontent.com/inhassong-netizen/changsinsalon/feed/substack.json')
+ fetch('https://api.rss2json.com/v1/api.json?rss_url=https%3A%2F%2Fsideby.substack.com%2Ffeed')
  .then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
-  (d.posts||[]).slice(0,6).forEach(function(p){
-   if(String(p.url).indexOf('https://sideby.substack.com/')!==0)return;
-   var a=document.createElement('a');a.className='card';a.href=p.url;a.target='_blank';a.rel='noopener';
+  (d.items||[]).slice(0,6).forEach(function(p){
+   if(String(p.link).indexOf('https://sideby.substack.com/')!==0)return;
+   var a=document.createElement('a');a.className='card';a.href=p.link;a.target='_blank';a.rel='noopener';
+   var t=document.createElement('textarea');function plain(h){t.innerHTML=String(h||'').replace(/<[^>]*>/g,'');return t.value.trim().slice(0,200)}
    function add(tag,cls,text){if(!text)return;var e=document.createElement(tag);if(cls)e.className=cls;e.textContent=text;a.appendChild(e)}
-   add('span','type',p.date);add('h3','',p.title);add('p','',p.summary);
+   add('span','type',String(p.pubDate||'').slice(0,10).replace(/-/g,'.'));add('h3','',plain(p.title));add('p','',plain(p.description));
    box.appendChild(a)});
   if(box.children.length)box.hidden=false;
  }).catch(function(){});
