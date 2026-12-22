@@ -55,7 +55,7 @@
   <div class="reads" id="sub-posts" data-max="3" data-only="1"><a class="read" href="https://www.youtube.com/@Sideby-k" target="_blank" rel="noopener"><div class="m"><b><span class="l l-en">Series</span><span class="l l-ko">시리즈</span><span class="l l-zh">系列</span><span class="l l-ja">シリーズ</span></b><span><span class="l l-en">Watch on YouTube</span><span class="l l-ko">유튜브에서 보기</span><span class="l l-zh">在YouTube观看</span><span class="l l-ja">YouTubeで見る</span></span></div><h3><span class="l l-en">Inès in Changsin</span><span class="l l-ko">이네스의 창신동</span><span class="l l-zh">伊内丝的昌信洞</span><span class="l l-ja">イネスのチャンシン洞</span></h3><p><span class="l l-en">Inès lives in Seoul and keeps coming back to Changsin-dong. Short animated stories about what she finds.</span><span class="l l-ko">서울에 사는 이네스가 창신동에서 발견한 것들을 담은 짧은 애니메이션.</span><span class="l l-zh">住在首尔的伊内丝常常回到昌信洞，短篇动画记录她的发现。</span><span class="l l-ja">ソウルに住むイネスがチャンシン洞で見つけたものを描く短編アニメ。</span></p></a></div><script>
 (function(){
  var box=document.getElementById('sub-posts');if(!box||!window.fetch)return;
- fetch('https://api.rss2json.com/v1/api.json?rss_url=https%3A%2F%2Fsideby.substack.com%2Ffeed')
+ fetch('https://api.rss2json.com/v1/api.json?rss_url=https%3A%2F%2Fsideby.substack.com%2Ffeed%3Fh%3D'+Math.floor(Date.now()/18e5))
  .then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
   var first=box.firstChild;
   (d.items||[]).slice(0,+box.dataset.max).forEach(function(p){
