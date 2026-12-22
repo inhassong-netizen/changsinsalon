@@ -1,0 +1,35 @@
+name: Substack feed
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/substack-feed.yml"
+      - ".github/scripts/substack_feed.py"
+
+permissions:
+  contents: write
+
+concurrency: substack-feed
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/scripts/substack_feed.py /tmp/substack.json
+      - name: Save to the feed branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git fetch --depth=1 origin feed; then
+            git checkout -B feed FETCH_HEAD
+          else
+            git checkout --orphan feed
+            git rm -rfq .
+          fi
+          cp /tmp/substack.json substack.json
+          git add substack.json
+          git diff --cached --quiet || (git commit -m "Update Substack posts" && git push origin feed)

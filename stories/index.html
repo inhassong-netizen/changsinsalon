@@ -29,6 +29,28 @@
   <h1 class="mega" style="font-size:clamp(48px,9vw,130px);margin-top:10px"><span class="l l-en">Stories from<br><em>the alleys</em></span><span class="l l-ko">골목에서 온<br><em>이야기</em></span><span class="l l-zh">来自小巷的<br><em>故事</em></span><span class="l l-ja">路地から<br><em>届く物語</em></span></h1>
 </div></div>
 <section style="padding-top:10px"><div class="wrap"><div class="cards"><a class="card" href="https://www.youtube.com/@Sideby-k" target="_blank" rel="noopener"><span class="type"><span class="l l-en">Series</span><span class="l l-ko">시리즈</span><span class="l l-zh">系列</span><span class="l l-ja">シリーズ</span></span><h3><span class="l l-en">Inès in Changsin</span><span class="l l-ko">이네스의 창신동</span><span class="l l-zh">伊内丝的昌信洞</span><span class="l l-ja">イネスのチャンシン洞</span></h3><p><span class="l l-en">Inès lives in Seoul and keeps coming back to Changsin-dong. Short animated stories about what she finds.</span><span class="l l-ko">서울에 사는 이네스가 창신동에서 발견한 것들을 담은 짧은 애니메이션.</span><span class="l l-zh">住在首尔的伊内丝常常回到昌信洞，短篇动画记录她的发现。</span><span class="l l-ja">ソウルに住むイネスがチャンシン洞で見つけたものを描く短編アニメ。</span></p><span class="more"><span class="l l-en">Watch on YouTube</span><span class="l l-ko">유튜브에서 보기</span><span class="l l-zh">在YouTube观看</span><span class="l l-ja">YouTubeで見る</span></span></a><div class="card soon"><span class="type"><span class="l l-en">Neighborhood</span><span class="l l-ko">동네</span><span class="l l-zh">街区</span><span class="l l-ja">まち</span></span><h3><span class="l l-en">Why Changsin-dong sounds like sewing machines</span><span class="l l-ko">창신동에서 재봉틀 소리가 들리는 이유</span><span class="l l-zh">为什么昌信洞到处是缝纫机的声音</span><span class="l l-ja">チャンシン洞にミシンの音が響く理由</span></h3><p><span class="l l-en">How a hillside next to Dongdaemun became one of Seoul's busiest garment workshop areas.</span><span class="l l-ko">동대문 옆 언덕이 서울의 봉제 골목이 되기까지.</span><span class="l l-zh">东大门旁的山坡如何成为首尔最繁忙的制衣作坊区。</span><span class="l l-ja">東大門の隣の坂道が、ソウル屈指の縫製工房街になるまで。</span></p><span class="more" style="color:var(--muted)"><span class="l l-en">Coming soon</span><span class="l l-ko">준비 중</span><span class="l l-zh">即将推出</span><span class="l l-ja">近日公開</span></span></div><div class="card soon"><span class="type"><span class="l l-en">People</span><span class="l l-ko">사람들</span><span class="l l-zh">人物</span><span class="l l-ja">ひと</span></span><h3><span class="l l-en">The people behind the sewing workshops</span><span class="l l-ko">봉제 공장 사람들</span><span class="l l-zh">缝纫作坊里的人们</span><span class="l l-ja">縫製工房の人びと</span></h3><p><span class="l l-en">Conversations with people who make things by hand in Changsin-dong.</span><span class="l l-ko">창신동에서 손으로 일하는 사람들과의 대화.</span><span class="l l-zh">与在昌信洞用双手工作的人们对话。</span><span class="l l-ja">チャンシン洞で手仕事をする人たちとの対話。</span></p><span class="more" style="color:var(--muted)"><span class="l l-en">Coming soon</span><span class="l l-ko">준비 중</span><span class="l l-zh">即将推出</span><span class="l l-ja">近日公開</span></span></div></div>
+<div id="substack" style="margin-top:64px">
+  <div class="label">Substack</div>
+  <h2 class="h-sec" style="margin-top:10px"><span class="l l-en">Letters from <em>SideBy</em></span><span class="l l-ko">사이드바이가 쓰는 <em>글</em></span><span class="l l-zh">SideBy的<em>来信</em></span><span class="l l-ja">SideByからの<em>手紙</em></span></h2>
+  <p class="lead" style="margin-top:18px"><span class="l l-en">I believe we grow a little closer, reading the same story side by side.</span><span class="l l-ko">나란히 앉아 같은 이야기를 읽다 보면, 우리는 조금 가까워진다고 믿습니다.</span><span class="l l-zh">我相信，并肩读着同一个故事，我们会更靠近一点。</span><span class="l l-ja">並んで同じ物語を読んでいると、私たちは少し近づけると信じています。</span></p>
+  <div class="cards" id="sub-posts" hidden style="margin-top:30px"></div>
+  <div class="actions"><a class="btn primary" href="https://sideby.substack.com" target="_blank" rel="noopener"><span class="l l-en">Read on Substack</span><span class="l l-ko">서브스택에서 읽기</span><span class="l l-zh">在Substack阅读</span><span class="l l-ja">Substackで読む</span></a></div>
+</div>
+<script>
+(function(){
+ var box=document.getElementById('sub-posts');if(!box||!window.fetch)return;
+ fetch('https://raw.githubusercontent.com/inhassong-netizen/changsinsalon/feed/substack.json')
+ .then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
+  (d.posts||[]).slice(0,6).forEach(function(p){
+   if(String(p.url).indexOf('https://sideby.substack.com/')!==0)return;
+   var a=document.createElement('a');a.className='card';a.href=p.url;a.target='_blank';a.rel='noopener';
+   function add(tag,cls,text){if(!text)return;var e=document.createElement(tag);if(cls)e.className=cls;e.textContent=text;a.appendChild(e)}
+   add('span','type',p.date);add('h3','',p.title);add('p','',p.summary);
+   box.appendChild(a)});
+  if(box.children.length)box.hidden=false;
+ }).catch(function(){});
+})();
+</script>
 <p style="margin-top:28px;color:var(--muted)"><span class="l l-en">New stories appear on Instagram and YouTube first.</span><span class="l l-ko">새 이야기는 인스타그램과 유튜브에 먼저 올라와요.</span><span class="l l-zh">新故事会先发布在Instagram和YouTube。</span><span class="l l-ja">新しいストーリーはInstagramとYouTubeで先に公開します。</span> <a href="https://www.instagram.com/changsinsalon/" target="_blank" rel="noopener"><b>Instagram</b></a> · <a href="https://www.youtube.com/@Sideby-k" target="_blank" rel="noopener"><b>YouTube</b></a></p>
 <p style="font-size:14px;color:var(--muted);margin-top:8px"><span class="l l-en">Inès is a fictional character who tells the Changsin Salon story.</span><span class="l l-ko">이네스는 창신살롱의 이야기 속 가상 인물이에요.</span><span class="l l-zh">伊内丝是讲述昌信沙龙故事的虚构角色。</span><span class="l l-ja">イネスはチャンシン・サロンの物語を語る架空のキャラクターです。</span></p>
 </div></section>
@@ -38,7 +60,7 @@
   <div style="display:flex;align-items:center;gap:18px"><img src="/img/mark-navy.jpg" alt="" width="84" height="84" style="border-radius:14px"><div class="big" style="font-size:clamp(34px,6vw,72px)">Changsin<br><em>Salon</em></div></div>
   <div class="row2">
     <div><div class="mono">Changsin Salon · Seoul</div>
-      <a href="https://www.instagram.com/changsinsalon/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.meetup.com/changsin-salon/" target="_blank" rel="noopener">Meetup</a> · <a href="https://www.youtube.com/@Sideby-k" target="_blank" rel="noopener">YouTube</a> · <a href="/links/"><span class="l l-en">All links</span><span class="l l-ko">모든 채널</span><span class="l l-zh">全部链接</span><span class="l l-ja">すべてのリンク</span></a></div>
+      <a href="https://www.instagram.com/changsinsalon/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.meetup.com/changsin-salon/" target="_blank" rel="noopener">Meetup</a> · <a href="https://www.youtube.com/@Sideby-k" target="_blank" rel="noopener">YouTube</a> · <a href="https://sideby.substack.com" target="_blank" rel="noopener">Substack</a> · <a href="/links/"><span class="l l-en">All links</span><span class="l l-ko">모든 채널</span><span class="l l-zh">全部链接</span><span class="l l-ja">すべてのリンク</span></a></div>
     <div class="by"><img src="/img/sideby-logo.png" alt="SideBy" width="70"><div><div class="mono">Created by</div><a href="https://www.instagram.com/sideby.kr/" target="_blank" rel="noopener">SideBy</a> · <span class="l l-en">a local creator in Changsin-dong</span><span class="l l-ko">창신동 로컬 크리에이터</span><span class="l l-zh">昌信洞本地创作者</span><span class="l l-ja">チャンシン洞のローカルクリエイター</span><br><span style="color:#888">상호 사이드바이</span></div></div>
   </div>
 </div></footer>
